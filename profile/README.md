@@ -17,8 +17,9 @@ Every repository in this organization is a read-only split of one component of [
 | [`gpio/integrated-circuits`](https://github.com/general-purpose-io/integrated-circuits) | What a chip driver is built from |
 | [`gpio/memory`](https://github.com/general-purpose-io/memory) | Memory drivers for displays and shared memory |
 | [`gpio/nuts-and-bolts`](https://github.com/general-purpose-io/nuts-and-bolts) | The shared support code |
+| [`gpio/analog`](https://github.com/general-purpose-io/analog) | Analog input and output. Planned, not implemented yet |
 
-The `analog` repository is from an earlier line and is not among the components the framework publishes now.
+Analog is planned as one more protocol like the others: your code reads and writes analog values, and whether they come from an ADC or DAC chip on an I2C bus or from a microcontroller bridge is the driver's business.
 
 ## Using them
 
